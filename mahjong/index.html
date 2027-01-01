@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d2928">
+  <title>Mahjong Clock · Justin Hoe</title>
+  <link rel="stylesheet" href="main.css">
+  <link rel="stylesheet" href="components/playerComponent.css">
+  <link rel="stylesheet" href="components/selectSoundComponent.css">
+  <link rel="stylesheet" href="components/bindKey.css">
+</head>
+<body>
+  <header>
+    <a href="../#projects">Portfolio</a>
+    <h1>Mahjong Clock</h1>
+    <button type="button" id="settings-open" aria-haspopup="dialog">Settings</button>
+  </header>
+  <main>
+    <div class="console">
+      <player-component class="player-top" role="button" tabindex="0" aria-label="Top seat"></player-component>
+      <player-component class="player-left" role="button" tabindex="0" aria-label="Left seat"></player-component>
+      <div class="clock">
+        <span class="label">Turn time</span>
+        <div id="time" class="time" role="timer">00:00</div>
+        <div class="controls">
+          <button id="startStop" class="play-button" aria-label="Start timer" title="Start timer"></button>
+          <button id="reset" aria-label="Reset all timers" title="Reset all timers">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+      <player-component class="player-right" role="button" tabindex="0" aria-label="Right seat"></player-component>
+      <player-component class="player-bottom" role="button" tabindex="0" aria-label="Bottom seat"></player-component>
+    </div>
+    <p class="guide"><span id="allowance">3 min per player</span> · Start the clock, then tap your seat at the end of each turn.</p>
+  </main>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <form method="dialog">
+      <h2 id="settings-title">Clock settings</h2>
+      <label for="time-limit">Seconds per player</label>
+      <input min="1" max="35999" step="1" required type="number" value="180" id="time-limit">
+      <p id="locked" hidden>Reset the clock to change the time or sounds.</p>
+      <div class="settings-sounds">
+        <strong>Seat</strong><strong>Sound</strong><strong>Shortcut</strong>
+        <span>Top</span>
+        <select-sound-component class="top-sound-input" id="top-sound-input"></select-sound-component>
+        <bind-key-component id="top-bind-component"></bind-key-component>
+        <span>Right</span>
+        <select-sound-component class="right-sound-input" id="right-sound-input"></select-sound-component>
+        <bind-key-component id="right-bind-component"></bind-key-component>
+        <span>Bottom</span>
+        <select-sound-component class="bottom-sound-input" id="bottom-sound-input"></select-sound-component>
+        <bind-key-component id="bottom-bind-component"></bind-key-component>
+        <span>Left</span>
+        <select-sound-component class="left-sound-input" id="left-sound-input"></select-sound-component>
+        <bind-key-component id="left-bind-component"></bind-key-component>
+      </div>
+      <button class="done">Done</button>
+    </form>
+  </dialog>
+  <script src="main.js"></script>
+  <script src="components/playerComponent.js"></script>
+  <script src="components/selectSoundComponent.js"></script>
+  <script src="components/bindKeyComponent.js"></script>
+</body>
+</html>

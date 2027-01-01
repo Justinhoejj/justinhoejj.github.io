@@ -1,0 +1,4 @@
+.settings-sounds { display: grid; grid-template-columns: auto 1fr 1.38fr; align-items: center; gap: .55rem; margin-block: 1.5rem; font-size: .94rem; }
+.settings-sounds strong { font-size: .875rem; font-weight: 600; color: #b9d8cf; }
+.settings-sounds button, .settings-sounds select { width: 100%; padding: .45rem .3rem; }
+.settings-sounds > * { min-width: 0; }
