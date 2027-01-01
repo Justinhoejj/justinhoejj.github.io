@@ -5,7 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Open WARD</title>
   <link rel="canonical" href="https://ward-live-app-547670026881.asia-southeast1.run.app/">
-  <meta http-equiv="refresh" content="0;url=https://ward-live-app-547670026881.asia-southeast1.run.app/">
+  <noscript>
+    <meta http-equiv="refresh" content="0;url=https://ward-live-app-547670026881.asia-southeast1.run.app/">
+  </noscript>
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
@@ -13,5 +15,9 @@
     <h1>WARD</h1>
     <a href="https://ward-live-app-547670026881.asia-southeast1.run.app/" class="button button-dark">Open WARD</a>
   </main>
+  <script>
+    const destination = document.querySelector('main a').href;
+    window.location.replace(destination);
+  </script>
 </body>
 </html>
