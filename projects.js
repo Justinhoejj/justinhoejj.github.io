@@ -77,21 +77,6 @@ const projects = [
     ],
   },
   {
-    id: "fintech-ml",
-    name: "NUS FinTech ML Projects",
-    category: "Data",
-    year: "2022",
-    theme: "cobalt",
-    mark: ["Forecasting", "Notebooks", "Sentiment"],
-    summary: "NUS FinTech notebooks on stock-price forecasting and sentiment classification.",
-    detail: "One project explores NVIDIA price forecasting with ARIMA and LSTM models. The other looks at sentiment classification and uses precision and recall to examine how well the model identifies positive and negative examples.",
-    tags: ["Time series", "Machine learning", "Jupyter"],
-    links: [
-      { label: "Forecasting notebooks", url: "https://github.com/Justinhoejj/nusfintech_ml_training_project1" },
-      { label: "Sentiment notebook", url: "https://github.com/Justinhoejj/nusfintech_ml_training_project2" },
-    ],
-  },
-  {
     id: "technical-analysis",
     name: "Technical Analysis Simulator",
     category: "Data",
@@ -140,24 +125,6 @@ const repositories = [
     "fork": false
   },
   {
-    "name": "matchHubCodingAssesment",
-    "url": "https://github.com/Justinhoejj/matchHubCodingAssesment",
-    "language": "JavaScript",
-    "fork": false
-  },
-  {
-    "name": "nusfintech_ml_training_project1",
-    "url": "https://github.com/Justinhoejj/nusfintech_ml_training_project1",
-    "language": "Jupyter Notebook",
-    "fork": false
-  },
-  {
-    "name": "nusfintech_ml_training_project2",
-    "url": "https://github.com/Justinhoejj/nusfintech_ml_training_project2",
-    "language": "Jupyter Notebook",
-    "fork": false
-  },
-  {
     "name": "pe",
     "url": "https://github.com/Justinhoejj/pe",
     "language": null,
@@ -202,30 +169,6 @@ const repositories = [
   {
     "name": "Best-README-Template",
     "url": "https://github.com/Justinhoejj/Best-README-Template",
-    "language": null,
-    "fork": true
-  },
-  {
-    "name": "FinTech-ML-Training",
-    "url": "https://github.com/Justinhoejj/FinTech-ML-Training",
-    "language": null,
-    "fork": true
-  },
-  {
-    "name": "ip",
-    "url": "https://github.com/Justinhoejj/ip",
-    "language": "Java",
-    "fork": true
-  },
-  {
-    "name": "tp",
-    "url": "https://github.com/Justinhoejj/tp",
-    "language": "Java",
-    "fork": true
-  },
-  {
-    "name": "usc-tech-training",
-    "url": "https://github.com/Justinhoejj/usc-tech-training",
     "language": null,
     "fork": true
   }
